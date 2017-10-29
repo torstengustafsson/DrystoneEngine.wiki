@@ -2,7 +2,7 @@
 
 Currently, a game can be created simply by including the main class defined in "GameEngine.h", creating an instance of it
 
-    #include "core/Game.h"
+    #include "GameEngine.h"
 
     int main(int argc, char *argv[]) {
       Game theGame(fps);
