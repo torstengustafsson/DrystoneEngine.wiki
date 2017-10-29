@@ -26,7 +26,7 @@ ex:
 
 Then you can bind your custom commands to SDL input, like this:
 
-    std::shared_ptr<InputHandler> inputHandler = theGame.inputHandler();
+    std::shared_ptr<InputHandler> inputHandler = std::make_shared<InputHandler>();
     inputHandler->addInputMapping(SDLK_x, new MyCommand());
 
 ---
