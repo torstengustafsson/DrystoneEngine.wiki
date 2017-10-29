@@ -1,5 +1,3 @@
-# Drystone Game Engine
-
 This game engine is built on top of SDL2, and can be used to create various games. This is a hobby project I work on in my spare time.
 
 To install it on your machine, you need the latest version of cmake. Installation is super simple:
