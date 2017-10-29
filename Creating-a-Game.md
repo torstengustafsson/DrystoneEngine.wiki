@@ -22,14 +22,14 @@ ex:
       void execute() override; // do stuff
     }
 
----
+***
 
 Then you can bind your custom commands to SDL input, like this:
 
     std::shared_ptr<InputHandler> inputHandler = theGame.inputHandler();
     inputHandler->addInputMapping(SDLK_x, new MyCommand());
 
----
+___
 
 The GameEngine want control over the input handler, so you will have to pass it to the GameEngine on initialization, like this:
 
