@@ -5,12 +5,8 @@ Currently, a game can be created simply by including the main class defined in "
     #include "GameEngine.h"
 
     int main(int argc, char *argv[]) {
-      Game theGame(fps);
-
-      while (!Globals::quit) {
-        // run the game
-        theGame.frame();
-      }
+      GameEngine theGame(fps);
+      theGame.run();
 
       return 0;
     }
