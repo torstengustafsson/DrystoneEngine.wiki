@@ -18,7 +18,7 @@ ex:
     #include "input/inc/InputCommand.h"
     class MyCommand : public InputCommand {
     public:
-      MyCommand(); // initialize stuff
+      MyCommand(); // initialize your stuff
       void execute() override; // do stuff
     }
 
