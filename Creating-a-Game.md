@@ -36,7 +36,7 @@ The GameEngine want control over the input handler, so you will have to pass it 
     GameEngine theGame(inputHandler, 60);
 
 
-Or, alternatively, you can create a GameEngine and then get access to a pointer to its InputHander, like this:
+Or, alternatively, you can create a GameEngine and then get access to a pointer to its InputHandler, like this:
 
     GameEngine theGame(60);
     std::shared_ptr<InputHandler> inputHandler = theGame.inputHandler();
