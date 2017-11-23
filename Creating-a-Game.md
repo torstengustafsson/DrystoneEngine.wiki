@@ -1,6 +1,6 @@
 # Creating a Game
 
-Currently, a game can be created simply by including the main class defined in "GameEngine.h", creating an instance of it
+Currently, a game can be created simply by including the main class defined in "GameEngine.h", and creating an instance of it
 
     #include "GameEngine.h"
 
