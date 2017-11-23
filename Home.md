@@ -8,7 +8,7 @@ To install it on your machine, you need the latest version of cmake. Installatio
 2. open the generated solution and build
 3. run any of the demo games to make sure it works!
 
-I have focused on working with Windows with Visual Studio, but I plan on making it work for Linux as well!
+I have focused on working on Windows with Visual Studio, but I plan on making it work for Linux as well!
 
 I put instructions on how to use the game engine in 
 
