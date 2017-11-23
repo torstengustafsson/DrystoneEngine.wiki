@@ -16,7 +16,7 @@ To add input to the game, you create commands which implement the InputCommand i
 ex:
 
     #include "input/inc/InputCommand.h"
-    class MyCommand : public Input Command {
+    class MyCommand : public InputCommand {
     public:
       MyCommand(); // initialize stuff
       void execute() override; // do stuff
